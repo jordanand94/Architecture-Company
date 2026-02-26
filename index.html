@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<title>Navigation Example</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" type="text/css" media="screen" href="css/styles.min.css">
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=SN+Pro:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+
+<!-- fav icon stuff -->
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+<link rel="manifest" href="site.webmanifest">
+
+</head>
+
+<body>
+<div id="headerWrapper">
+	<header>
+        <img src="images/logo.png" alt="logo">
+		<span>East River Architecture</span>
+	</header>
+</div><!-- end header wrapper -->
+
+    
+    
+<div id="navWrapper">
+    <nav>
+        <ul>
+            <li class="active"><a href="#">Learn</a></li>
+            <li><a href="#">Practice</a></li>
+            <li><a href="#">Implement</a></li>
+        </ul>
+    </nav>
+</div> <!-- end nav wrapper -->
+
+<div id="mainWrapper">
+    <main>
+        <picture class="hero">
+            <source media="(max-width: 700px)" srcset="images/hero-small.webp">
+            <source media="(max-width: 1100px)" srcset="images/hero-medium.webp">
+            <img src="images/hero-large.webp" alt="Hero image">
+        </picture>
+
+        <h1>My Video With Captions</h1>
+        <video controls>
+            <source src="media/trimmed_hb.mp4" type="video/mp4" />
+            <source src="media/trimmed.mov" type="video/webm" />
+            <track
+              label="English"
+              kind="subtitles"
+              srclang="en"
+              src="media/jordan-en.vtt"
+              default />
+            <track
+              label="Español"
+              kind="subtitles"
+              srclang="es"
+              src="media/jordan-es.vtt" />
+          </video>
+<details>
+    <summary>Video Transcript</summary>
+    <p>When you record your video it's important that you remember four things first of all speak clearly reduce any background noise such as noisy roomates television being on somewhere and be sure and promote something really important and cool like a water bottle or some Wheat Thins</p><p>Make sure that your camera is set on something or is on a tripod and then above all have fun</p>
+    </p>
+</details>
+
+     
+
+    </main>
+</div><!-- end main wrapper -->
+    
+<div id="footerWrapper">
+    <footer>
+        <p>Copyright &copy; 2026 Jordan Anderson</p>
+    </footer>
+</div> <!-- end footer wrapper -->
+   
+</body>
+</html> 
